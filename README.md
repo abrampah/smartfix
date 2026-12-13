@@ -84,6 +84,7 @@ then run `python smartfix.py my_account.json`.
 * One recommended fix blocked **56%** of exposed identities, vs **16%** for a random permission.
   The full plan left **0** exposed in all 20 accounts.
 * At 1,000 identities: BFS and UCS expand about 14,500 nodes, A\* expands 268.
+* Every count above is deterministic; only the millisecond timings change from machine to machine.
 * Full tables: [`results/results.md`](results/results.md) and [`results/results.csv`](results/results.csv).
 
 | Best fix vs a random fix | Nodes expanded as accounts grow |
