@@ -1,0 +1,146 @@
+{
+ "demo": [
+  "intern",
+  "dev-role",
+  "dev-2",
+  "sandbox",
+  "analyst",
+  "data-eng",
+  "etl-job"
+ ],
+ "t01": [
+  "user-002"
+ ],
+ "t02": [
+  "user-002",
+  "user-003",
+  "user-004",
+  "user-006",
+  "role-007"
+ ],
+ "t03": [
+  "user-002",
+  "user-003",
+  "user-005",
+  "user-007",
+  "role-008"
+ ],
+ "t04": [
+  "user-002"
+ ],
+ "t05": [
+  "user-002",
+  "role-003",
+  "user-004",
+  "user-006"
+ ],
+ "t06": [
+  "user-002"
+ ],
+ "t07": [
+  "user-002",
+  "role-003",
+  "user-005",
+  "user-006",
+  "role-007"
+ ],
+ "t08": [
+  "user-002",
+  "role-003",
+  "role-004",
+  "user-005",
+  "user-006",
+  "role-007"
+ ],
+ "t09": [
+  "user-002",
+  "user-003",
+  "role-004"
+ ],
+ "t10": [
+  "user-002",
+  "role-003",
+  "role-004",
+  "role-005",
+  "user-007",
+  "user-008",
+  "role-009",
+  "user-010",
+  "role-011",
+  "role-012"
+ ],
+ "t11": [
+  "user-002",
+  "role-003",
+  "role-004",
+  "role-005",
+  "user-007",
+  "user-008",
+  "role-009",
+  "role-010"
+ ],
+ "t12": [
+  "user-002",
+  "role-003",
+  "role-004"
+ ],
+ "t13": [
+  "user-002",
+  "user-003",
+  "user-005",
+  "role-006"
+ ],
+ "t14": [
+  "user-002",
+  "user-003"
+ ],
+ "t15": [
+  "user-002",
+  "user-004",
+  "role-005"
+ ],
+ "t16": [
+  "user-002",
+  "user-003",
+  "role-004",
+  "role-005",
+  "user-007",
+  "role-008",
+  "user-009",
+  "user-010",
+  "user-011",
+  "role-012"
+ ],
+ "t17": [
+  "user-002",
+  "user-003",
+  "user-004",
+  "user-005",
+  "role-006",
+  "role-007",
+  "user-008",
+  "user-009",
+  "role-010"
+ ],
+ "t18": [
+  "user-002",
+  "user-003",
+  "role-004",
+  "role-005",
+  "user-007",
+  "user-008",
+  "role-009",
+  "user-010",
+  "user-011"
+ ],
+ "t19": [
+  "user-002",
+  "user-004",
+  "role-005",
+  "role-006"
+ ],
+ "t20": [
+  "user-002",
+  "user-003"
+ ]
+}

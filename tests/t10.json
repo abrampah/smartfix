@@ -1,0 +1,1733 @@
+{
+ "UserDetailList": [
+  {
+   "UserName": "user-002",
+   "Arn": "arn:aws:iam::111122223333:user/user-002",
+   "GroupList": [],
+   "UserPolicyList": [
+    {
+     "PolicyName": "user-002-policy-1",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "iam:PassRole"
+        ],
+        "Resource": "arn:aws:iam::111122223333:role/role-003"
+       }
+      ]
+     }
+    },
+    {
+     "PolicyName": "user-002-policy-2",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "lambda:CreateFunction"
+        ],
+        "Resource": "*"
+       }
+      ]
+     }
+    }
+   ],
+   "AttachedManagedPolicies": []
+  },
+  {
+   "UserName": "user-007",
+   "Arn": "arn:aws:iam::111122223333:user/user-007",
+   "GroupList": [],
+   "UserPolicyList": [
+    {
+     "PolicyName": "user-007-policy-1",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "iam:UpdateLoginProfile"
+        ],
+        "Resource": "arn:aws:iam::111122223333:user/user-008"
+       }
+      ]
+     }
+    }
+   ],
+   "AttachedManagedPolicies": []
+  },
+  {
+   "UserName": "user-008",
+   "Arn": "arn:aws:iam::111122223333:user/user-008",
+   "GroupList": [],
+   "UserPolicyList": [
+    {
+     "PolicyName": "user-008-policy-1",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "iam:UpdateAssumeRolePolicy",
+         "sts:AssumeRole"
+        ],
+        "Resource": "arn:aws:iam::111122223333:role/role-009"
+       }
+      ]
+     }
+    }
+   ],
+   "AttachedManagedPolicies": []
+  },
+  {
+   "UserName": "user-010",
+   "Arn": "arn:aws:iam::111122223333:user/user-010",
+   "GroupList": [],
+   "UserPolicyList": [
+    {
+     "PolicyName": "user-010-policy-1",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "sts:AssumeRole"
+        ],
+        "Resource": "arn:aws:iam::111122223333:role/role-011"
+       }
+      ]
+     }
+    }
+   ],
+   "AttachedManagedPolicies": []
+  },
+  {
+   "UserName": "admin-013",
+   "Arn": "arn:aws:iam::111122223333:user/admin-013",
+   "GroupList": [],
+   "UserPolicyList": [],
+   "AttachedManagedPolicies": [
+    {
+     "PolicyName": "AdministratorAccess",
+     "PolicyArn": "arn:aws:iam::aws:policy/AdministratorAccess"
+    }
+   ]
+  },
+  {
+   "UserName": "user-015",
+   "Arn": "arn:aws:iam::111122223333:user/user-015",
+   "GroupList": [],
+   "UserPolicyList": [
+    {
+     "PolicyName": "user-015-policy-1",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "ec2:DescribeInstances"
+        ],
+        "Resource": "*"
+       }
+      ]
+     }
+    }
+   ],
+   "AttachedManagedPolicies": []
+  },
+  {
+   "UserName": "user-016",
+   "Arn": "arn:aws:iam::111122223333:user/user-016",
+   "GroupList": [],
+   "UserPolicyList": [
+    {
+     "PolicyName": "user-016-policy-1",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "cloudwatch:GetMetricData"
+        ],
+        "Resource": "*"
+       }
+      ]
+     }
+    },
+    {
+     "PolicyName": "user-016-policy-2",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "sts:AssumeRole"
+        ],
+        "Resource": "arn:aws:iam::111122223333:role/role-029"
+       }
+      ]
+     }
+    }
+   ],
+   "AttachedManagedPolicies": []
+  },
+  {
+   "UserName": "user-017",
+   "Arn": "arn:aws:iam::111122223333:user/user-017",
+   "GroupList": [],
+   "UserPolicyList": [
+    {
+     "PolicyName": "user-017-policy-1",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "sqs:SendMessage"
+        ],
+        "Resource": "*"
+       }
+      ]
+     }
+    },
+    {
+     "PolicyName": "user-017-policy-2",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "iam:UpdateAssumeRolePolicy"
+        ],
+        "Resource": "arn:aws:iam::111122223333:role/role-028"
+       }
+      ]
+     }
+    }
+   ],
+   "AttachedManagedPolicies": []
+  },
+  {
+   "UserName": "user-018",
+   "Arn": "arn:aws:iam::111122223333:user/user-018",
+   "GroupList": [],
+   "UserPolicyList": [
+    {
+     "PolicyName": "user-018-policy-1",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "iam:GetUser"
+        ],
+        "Resource": "*"
+       }
+      ]
+     }
+    },
+    {
+     "PolicyName": "user-018-policy-2",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "iam:PassRole"
+        ],
+        "Resource": "*"
+       }
+      ]
+     }
+    }
+   ],
+   "AttachedManagedPolicies": []
+  },
+  {
+   "UserName": "user-020",
+   "Arn": "arn:aws:iam::111122223333:user/user-020",
+   "GroupList": [],
+   "UserPolicyList": [
+    {
+     "PolicyName": "user-020-policy-1",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "sqs:SendMessage"
+        ],
+        "Resource": "*"
+       }
+      ]
+     }
+    }
+   ],
+   "AttachedManagedPolicies": []
+  },
+  {
+   "UserName": "user-022",
+   "Arn": "arn:aws:iam::111122223333:user/user-022",
+   "GroupList": [],
+   "UserPolicyList": [
+    {
+     "PolicyName": "user-022-policy-1",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "logs:PutLogEvents"
+        ],
+        "Resource": "*"
+       }
+      ]
+     }
+    }
+   ],
+   "AttachedManagedPolicies": []
+  },
+  {
+   "UserName": "user-025",
+   "Arn": "arn:aws:iam::111122223333:user/user-025",
+   "GroupList": [],
+   "UserPolicyList": [
+    {
+     "PolicyName": "user-025-policy-1",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "sqs:SendMessage"
+        ],
+        "Resource": "*"
+       }
+      ]
+     }
+    },
+    {
+     "PolicyName": "user-025-policy-2",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "sts:AssumeRole"
+        ],
+        "Resource": "*"
+       }
+      ]
+     }
+    }
+   ],
+   "AttachedManagedPolicies": []
+  },
+  {
+   "UserName": "user-026",
+   "Arn": "arn:aws:iam::111122223333:user/user-026",
+   "GroupList": [],
+   "UserPolicyList": [
+    {
+     "PolicyName": "user-026-policy-1",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "ec2:DescribeInstances"
+        ],
+        "Resource": "*"
+       }
+      ]
+     }
+    },
+    {
+     "PolicyName": "user-026-policy-2",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "iam:UpdateAssumeRolePolicy"
+        ],
+        "Resource": "arn:aws:iam::111122223333:role/role-033"
+       }
+      ]
+     }
+    }
+   ],
+   "AttachedManagedPolicies": []
+  },
+  {
+   "UserName": "user-027",
+   "Arn": "arn:aws:iam::111122223333:user/user-027",
+   "GroupList": [],
+   "UserPolicyList": [
+    {
+     "PolicyName": "user-027-policy-1",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "cloudwatch:GetMetricData"
+        ],
+        "Resource": "*"
+       }
+      ]
+     }
+    }
+   ],
+   "AttachedManagedPolicies": []
+  },
+  {
+   "UserName": "user-030",
+   "Arn": "arn:aws:iam::111122223333:user/user-030",
+   "GroupList": [],
+   "UserPolicyList": [
+    {
+     "PolicyName": "user-030-policy-1",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "logs:PutLogEvents"
+        ],
+        "Resource": "*"
+       }
+      ]
+     }
+    }
+   ],
+   "AttachedManagedPolicies": []
+  },
+  {
+   "UserName": "user-032",
+   "Arn": "arn:aws:iam::111122223333:user/user-032",
+   "GroupList": [],
+   "UserPolicyList": [
+    {
+     "PolicyName": "user-032-policy-1",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "dynamodb:Query"
+        ],
+        "Resource": "*"
+       }
+      ]
+     }
+    }
+   ],
+   "AttachedManagedPolicies": []
+  },
+  {
+   "UserName": "user-036",
+   "Arn": "arn:aws:iam::111122223333:user/user-036",
+   "GroupList": [],
+   "UserPolicyList": [
+    {
+     "PolicyName": "user-036-policy-1",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "dynamodb:Query"
+        ],
+        "Resource": "*"
+       }
+      ]
+     }
+    },
+    {
+     "PolicyName": "user-036-policy-2",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "lambda:CreateFunction"
+        ],
+        "Resource": "*"
+       }
+      ]
+     }
+    }
+   ],
+   "AttachedManagedPolicies": []
+  },
+  {
+   "UserName": "user-037",
+   "Arn": "arn:aws:iam::111122223333:user/user-037",
+   "GroupList": [],
+   "UserPolicyList": [
+    {
+     "PolicyName": "user-037-policy-1",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "cloudwatch:GetMetricData"
+        ],
+        "Resource": "*"
+       }
+      ]
+     }
+    }
+   ],
+   "AttachedManagedPolicies": []
+  },
+  {
+   "UserName": "user-038",
+   "Arn": "arn:aws:iam::111122223333:user/user-038",
+   "GroupList": [],
+   "UserPolicyList": [
+    {
+     "PolicyName": "user-038-policy-1",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "logs:PutLogEvents"
+        ],
+        "Resource": "*"
+       }
+      ]
+     }
+    }
+   ],
+   "AttachedManagedPolicies": []
+  },
+  {
+   "UserName": "user-041",
+   "Arn": "arn:aws:iam::111122223333:user/user-041",
+   "GroupList": [],
+   "UserPolicyList": [
+    {
+     "PolicyName": "user-041-policy-1",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "iam:GetUser"
+        ],
+        "Resource": "*"
+       }
+      ]
+     }
+    },
+    {
+     "PolicyName": "user-041-policy-2",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "sts:AssumeRole"
+        ],
+        "Resource": "*"
+       }
+      ]
+     }
+    },
+    {
+     "PolicyName": "user-041-policy-3",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "sts:AssumeRole"
+        ],
+        "Resource": "arn:aws:iam::111122223333:role/role-043"
+       }
+      ]
+     }
+    }
+   ],
+   "AttachedManagedPolicies": []
+  },
+  {
+   "UserName": "user-044",
+   "Arn": "arn:aws:iam::111122223333:user/user-044",
+   "GroupList": [],
+   "UserPolicyList": [
+    {
+     "PolicyName": "user-044-policy-1",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "s3:GetObject",
+         "s3:ListBucket"
+        ],
+        "Resource": "*"
+       }
+      ]
+     }
+    }
+   ],
+   "AttachedManagedPolicies": []
+  },
+  {
+   "UserName": "user-046",
+   "Arn": "arn:aws:iam::111122223333:user/user-046",
+   "GroupList": [],
+   "UserPolicyList": [
+    {
+     "PolicyName": "user-046-policy-1",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "cloudwatch:GetMetricData"
+        ],
+        "Resource": "*"
+       }
+      ]
+     }
+    },
+    {
+     "PolicyName": "user-046-policy-2",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "iam:PassRole"
+        ],
+        "Resource": "*"
+       }
+      ]
+     }
+    }
+   ],
+   "AttachedManagedPolicies": []
+  }
+ ],
+ "GroupDetailList": [],
+ "RoleDetailList": [
+  {
+   "RoleName": "admin-role-001",
+   "Arn": "arn:aws:iam::111122223333:role/admin-role-001",
+   "AssumeRolePolicyDocument": {
+    "Version": "2012-10-17",
+    "Statement": [
+     {
+      "Effect": "Allow",
+      "Principal": {
+       "Service": [
+        "ec2.amazonaws.com"
+       ]
+      },
+      "Action": "sts:AssumeRole"
+     }
+    ]
+   },
+   "RolePolicyList": [],
+   "AttachedManagedPolicies": [
+    {
+     "PolicyName": "AdministratorAccess",
+     "PolicyArn": "arn:aws:iam::aws:policy/AdministratorAccess"
+    }
+   ]
+  },
+  {
+   "RoleName": "role-003",
+   "Arn": "arn:aws:iam::111122223333:role/role-003",
+   "AssumeRolePolicyDocument": {
+    "Version": "2012-10-17",
+    "Statement": [
+     {
+      "Effect": "Allow",
+      "Principal": {
+       "Service": [
+        "lambda.amazonaws.com"
+       ]
+      },
+      "Action": "sts:AssumeRole"
+     }
+    ]
+   },
+   "RolePolicyList": [
+    {
+     "PolicyName": "role-003-policy-1",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "iam:PassRole"
+        ],
+        "Resource": "arn:aws:iam::111122223333:role/role-004"
+       }
+      ]
+     }
+    },
+    {
+     "PolicyName": "role-003-policy-2",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "ec2:RunInstances"
+        ],
+        "Resource": "*"
+       }
+      ]
+     }
+    }
+   ],
+   "AttachedManagedPolicies": []
+  },
+  {
+   "RoleName": "role-004",
+   "Arn": "arn:aws:iam::111122223333:role/role-004",
+   "AssumeRolePolicyDocument": {
+    "Version": "2012-10-17",
+    "Statement": [
+     {
+      "Effect": "Allow",
+      "Principal": {
+       "Service": [
+        "ec2.amazonaws.com"
+       ]
+      },
+      "Action": "sts:AssumeRole"
+     }
+    ]
+   },
+   "RolePolicyList": [
+    {
+     "PolicyName": "role-004-policy-1",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "sts:AssumeRole"
+        ],
+        "Resource": "arn:aws:iam::111122223333:role/role-005"
+       }
+      ]
+     }
+    }
+   ],
+   "AttachedManagedPolicies": []
+  },
+  {
+   "RoleName": "role-005",
+   "Arn": "arn:aws:iam::111122223333:role/role-005",
+   "AssumeRolePolicyDocument": {
+    "Version": "2012-10-17",
+    "Statement": [
+     {
+      "Effect": "Allow",
+      "Principal": {
+       "AWS": [
+        "arn:aws:iam::111122223333:role/role-004"
+       ]
+      },
+      "Action": "sts:AssumeRole"
+     }
+    ]
+   },
+   "RolePolicyList": [
+    {
+     "PolicyName": "role-005-policy-1",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "iam:UpdateAssumeRolePolicy",
+         "sts:AssumeRole"
+        ],
+        "Resource": "arn:aws:iam::111122223333:role/admin-role-006"
+       }
+      ]
+     }
+    }
+   ],
+   "AttachedManagedPolicies": []
+  },
+  {
+   "RoleName": "admin-role-006",
+   "Arn": "arn:aws:iam::111122223333:role/admin-role-006",
+   "AssumeRolePolicyDocument": {
+    "Version": "2012-10-17",
+    "Statement": [
+     {
+      "Effect": "Allow",
+      "Principal": {
+       "Service": [
+        "glue.amazonaws.com"
+       ]
+      },
+      "Action": "sts:AssumeRole"
+     }
+    ]
+   },
+   "RolePolicyList": [],
+   "AttachedManagedPolicies": [
+    {
+     "PolicyName": "AdministratorAccess",
+     "PolicyArn": "arn:aws:iam::aws:policy/AdministratorAccess"
+    }
+   ]
+  },
+  {
+   "RoleName": "role-009",
+   "Arn": "arn:aws:iam::111122223333:role/role-009",
+   "AssumeRolePolicyDocument": {
+    "Version": "2012-10-17",
+    "Statement": [
+     {
+      "Effect": "Allow",
+      "Principal": {
+       "Service": [
+        "glue.amazonaws.com"
+       ]
+      },
+      "Action": "sts:AssumeRole"
+     }
+    ]
+   },
+   "RolePolicyList": [
+    {
+     "PolicyName": "role-009-policy-1",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "iam:AttachRolePolicy"
+        ],
+        "Resource": "arn:aws:iam::111122223333:role/role-009"
+       }
+      ]
+     }
+    }
+   ],
+   "AttachedManagedPolicies": []
+  },
+  {
+   "RoleName": "role-011",
+   "Arn": "arn:aws:iam::111122223333:role/role-011",
+   "AssumeRolePolicyDocument": {
+    "Version": "2012-10-17",
+    "Statement": [
+     {
+      "Effect": "Allow",
+      "Principal": {
+       "AWS": [
+        "arn:aws:iam::111122223333:user/user-010"
+       ]
+      },
+      "Action": "sts:AssumeRole"
+     }
+    ]
+   },
+   "RolePolicyList": [
+    {
+     "PolicyName": "role-011-policy-1",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "sts:AssumeRole"
+        ],
+        "Resource": "arn:aws:iam::111122223333:role/role-012"
+       }
+      ]
+     }
+    }
+   ],
+   "AttachedManagedPolicies": []
+  },
+  {
+   "RoleName": "role-012",
+   "Arn": "arn:aws:iam::111122223333:role/role-012",
+   "AssumeRolePolicyDocument": {
+    "Version": "2012-10-17",
+    "Statement": [
+     {
+      "Effect": "Allow",
+      "Principal": {
+       "AWS": [
+        "arn:aws:iam::111122223333:role/role-011"
+       ]
+      },
+      "Action": "sts:AssumeRole"
+     }
+    ]
+   },
+   "RolePolicyList": [
+    {
+     "PolicyName": "role-012-policy-1",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "iam:UpdateLoginProfile"
+        ],
+        "Resource": "arn:aws:iam::111122223333:user/admin-013"
+       }
+      ]
+     }
+    }
+   ],
+   "AttachedManagedPolicies": []
+  },
+  {
+   "RoleName": "role-014",
+   "Arn": "arn:aws:iam::111122223333:role/role-014",
+   "AssumeRolePolicyDocument": {
+    "Version": "2012-10-17",
+    "Statement": [
+     {
+      "Effect": "Allow",
+      "Principal": {
+       "Service": [
+        "ec2.amazonaws.com"
+       ]
+      },
+      "Action": "sts:AssumeRole"
+     }
+    ]
+   },
+   "RolePolicyList": [
+    {
+     "PolicyName": "role-014-policy-1",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "iam:GetUser"
+        ],
+        "Resource": "*"
+       }
+      ]
+     }
+    },
+    {
+     "PolicyName": "role-014-policy-2",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "iam:CreateAccessKey"
+        ],
+        "Resource": "arn:aws:iam::111122223333:role/role-014"
+       }
+      ]
+     }
+    }
+   ],
+   "AttachedManagedPolicies": []
+  },
+  {
+   "RoleName": "role-019",
+   "Arn": "arn:aws:iam::111122223333:role/role-019",
+   "AssumeRolePolicyDocument": {
+    "Version": "2012-10-17",
+    "Statement": [
+     {
+      "Effect": "Allow",
+      "Principal": {
+       "Service": [
+        "lambda.amazonaws.com"
+       ]
+      },
+      "Action": "sts:AssumeRole"
+     }
+    ]
+   },
+   "RolePolicyList": [
+    {
+     "PolicyName": "role-019-policy-1",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "cloudwatch:GetMetricData"
+        ],
+        "Resource": "*"
+       }
+      ]
+     }
+    },
+    {
+     "PolicyName": "role-019-policy-2",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "lambda:CreateFunction"
+        ],
+        "Resource": "*"
+       }
+      ]
+     }
+    }
+   ],
+   "AttachedManagedPolicies": []
+  },
+  {
+   "RoleName": "role-021",
+   "Arn": "arn:aws:iam::111122223333:role/role-021",
+   "AssumeRolePolicyDocument": {
+    "Version": "2012-10-17",
+    "Statement": [
+     {
+      "Effect": "Allow",
+      "Principal": {
+       "Service": [
+        "lambda.amazonaws.com"
+       ]
+      },
+      "Action": "sts:AssumeRole"
+     }
+    ]
+   },
+   "RolePolicyList": [
+    {
+     "PolicyName": "role-021-policy-1",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "iam:GetUser"
+        ],
+        "Resource": "*"
+       }
+      ]
+     }
+    },
+    {
+     "PolicyName": "role-021-policy-2",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "iam:PassRole"
+        ],
+        "Resource": "*"
+       }
+      ]
+     }
+    }
+   ],
+   "AttachedManagedPolicies": []
+  },
+  {
+   "RoleName": "role-023",
+   "Arn": "arn:aws:iam::111122223333:role/role-023",
+   "AssumeRolePolicyDocument": {
+    "Version": "2012-10-17",
+    "Statement": [
+     {
+      "Effect": "Allow",
+      "Principal": {
+       "Service": [
+        "ec2.amazonaws.com"
+       ]
+      },
+      "Action": "sts:AssumeRole"
+     }
+    ]
+   },
+   "RolePolicyList": [
+    {
+     "PolicyName": "role-023-policy-1",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "ec2:DescribeInstances"
+        ],
+        "Resource": "*"
+       }
+      ]
+     }
+    },
+    {
+     "PolicyName": "role-023-policy-2",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "lambda:CreateFunction"
+        ],
+        "Resource": "*"
+       }
+      ]
+     }
+    }
+   ],
+   "AttachedManagedPolicies": []
+  },
+  {
+   "RoleName": "role-024",
+   "Arn": "arn:aws:iam::111122223333:role/role-024",
+   "AssumeRolePolicyDocument": {
+    "Version": "2012-10-17",
+    "Statement": [
+     {
+      "Effect": "Allow",
+      "Principal": {
+       "Service": [
+        "lambda.amazonaws.com"
+       ]
+      },
+      "Action": "sts:AssumeRole"
+     },
+     {
+      "Effect": "Allow",
+      "Principal": {
+       "AWS": [
+        "arn:aws:iam::111122223333:role/role-035"
+       ]
+      },
+      "Action": "sts:AssumeRole"
+     }
+    ]
+   },
+   "RolePolicyList": [
+    {
+     "PolicyName": "role-024-policy-1",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "logs:PutLogEvents"
+        ],
+        "Resource": "*"
+       }
+      ]
+     }
+    },
+    {
+     "PolicyName": "role-024-policy-2",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "sts:AssumeRole"
+        ],
+        "Resource": "*"
+       }
+      ]
+     }
+    }
+   ],
+   "AttachedManagedPolicies": []
+  },
+  {
+   "RoleName": "role-028",
+   "Arn": "arn:aws:iam::111122223333:role/role-028",
+   "AssumeRolePolicyDocument": {
+    "Version": "2012-10-17",
+    "Statement": [
+     {
+      "Effect": "Allow",
+      "Principal": {
+       "Service": [
+        "lambda.amazonaws.com"
+       ]
+      },
+      "Action": "sts:AssumeRole"
+     }
+    ]
+   },
+   "RolePolicyList": [
+    {
+     "PolicyName": "role-028-policy-1",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "logs:PutLogEvents"
+        ],
+        "Resource": "*"
+       }
+      ]
+     }
+    }
+   ],
+   "AttachedManagedPolicies": []
+  },
+  {
+   "RoleName": "role-029",
+   "Arn": "arn:aws:iam::111122223333:role/role-029",
+   "AssumeRolePolicyDocument": {
+    "Version": "2012-10-17",
+    "Statement": [
+     {
+      "Effect": "Allow",
+      "Principal": {
+       "Service": [
+        "ec2.amazonaws.com"
+       ]
+      },
+      "Action": "sts:AssumeRole"
+     },
+     {
+      "Effect": "Allow",
+      "Principal": {
+       "AWS": [
+        "arn:aws:iam::111122223333:user/user-016"
+       ]
+      },
+      "Action": "sts:AssumeRole"
+     }
+    ]
+   },
+   "RolePolicyList": [
+    {
+     "PolicyName": "role-029-policy-1",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "iam:GetUser"
+        ],
+        "Resource": "*"
+       }
+      ]
+     }
+    },
+    {
+     "PolicyName": "role-029-policy-2",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "sts:AssumeRole"
+        ],
+        "Resource": "arn:aws:iam::111122223333:role/role-035"
+       }
+      ]
+     }
+    }
+   ],
+   "AttachedManagedPolicies": []
+  },
+  {
+   "RoleName": "role-031",
+   "Arn": "arn:aws:iam::111122223333:role/role-031",
+   "AssumeRolePolicyDocument": {
+    "Version": "2012-10-17",
+    "Statement": [
+     {
+      "Effect": "Allow",
+      "Principal": {
+       "Service": [
+        "lambda.amazonaws.com"
+       ]
+      },
+      "Action": "sts:AssumeRole"
+     }
+    ]
+   },
+   "RolePolicyList": [
+    {
+     "PolicyName": "role-031-policy-1",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "ec2:DescribeInstances"
+        ],
+        "Resource": "*"
+       }
+      ]
+     }
+    }
+   ],
+   "AttachedManagedPolicies": []
+  },
+  {
+   "RoleName": "role-033",
+   "Arn": "arn:aws:iam::111122223333:role/role-033",
+   "AssumeRolePolicyDocument": {
+    "Version": "2012-10-17",
+    "Statement": [
+     {
+      "Effect": "Allow",
+      "Principal": {
+       "Service": [
+        "lambda.amazonaws.com"
+       ]
+      },
+      "Action": "sts:AssumeRole"
+     },
+     {
+      "Effect": "Allow",
+      "Principal": {
+       "AWS": [
+        "arn:aws:iam::111122223333:role/role-035"
+       ]
+      },
+      "Action": "sts:AssumeRole"
+     }
+    ]
+   },
+   "RolePolicyList": [
+    {
+     "PolicyName": "role-033-policy-1",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "logs:PutLogEvents"
+        ],
+        "Resource": "*"
+       }
+      ]
+     }
+    }
+   ],
+   "AttachedManagedPolicies": []
+  },
+  {
+   "RoleName": "role-034",
+   "Arn": "arn:aws:iam::111122223333:role/role-034",
+   "AssumeRolePolicyDocument": {
+    "Version": "2012-10-17",
+    "Statement": [
+     {
+      "Effect": "Allow",
+      "Principal": {
+       "Service": [
+        "ec2.amazonaws.com"
+       ]
+      },
+      "Action": "sts:AssumeRole"
+     }
+    ]
+   },
+   "RolePolicyList": [
+    {
+     "PolicyName": "role-034-policy-1",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "cloudwatch:GetMetricData"
+        ],
+        "Resource": "*"
+       }
+      ]
+     }
+    }
+   ],
+   "AttachedManagedPolicies": []
+  },
+  {
+   "RoleName": "role-035",
+   "Arn": "arn:aws:iam::111122223333:role/role-035",
+   "AssumeRolePolicyDocument": {
+    "Version": "2012-10-17",
+    "Statement": [
+     {
+      "Effect": "Allow",
+      "Principal": {
+       "Service": [
+        "lambda.amazonaws.com"
+       ]
+      },
+      "Action": "sts:AssumeRole"
+     },
+     {
+      "Effect": "Allow",
+      "Principal": {
+       "AWS": [
+        "arn:aws:iam::111122223333:role/role-029"
+       ]
+      },
+      "Action": "sts:AssumeRole"
+     }
+    ]
+   },
+   "RolePolicyList": [
+    {
+     "PolicyName": "role-035-policy-1",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "logs:PutLogEvents"
+        ],
+        "Resource": "*"
+       }
+      ]
+     }
+    },
+    {
+     "PolicyName": "role-035-policy-2",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "sts:AssumeRole"
+        ],
+        "Resource": "arn:aws:iam::111122223333:role/role-033"
+       }
+      ]
+     }
+    },
+    {
+     "PolicyName": "role-035-policy-3",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "sts:AssumeRole"
+        ],
+        "Resource": "arn:aws:iam::111122223333:role/role-024"
+       }
+      ]
+     }
+    }
+   ],
+   "AttachedManagedPolicies": []
+  },
+  {
+   "RoleName": "role-039",
+   "Arn": "arn:aws:iam::111122223333:role/role-039",
+   "AssumeRolePolicyDocument": {
+    "Version": "2012-10-17",
+    "Statement": [
+     {
+      "Effect": "Allow",
+      "Principal": {
+       "Service": [
+        "ec2.amazonaws.com"
+       ]
+      },
+      "Action": "sts:AssumeRole"
+     }
+    ]
+   },
+   "RolePolicyList": [
+    {
+     "PolicyName": "role-039-policy-1",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "s3:GetObject",
+         "s3:ListBucket"
+        ],
+        "Resource": "*"
+       }
+      ]
+     }
+    }
+   ],
+   "AttachedManagedPolicies": []
+  },
+  {
+   "RoleName": "role-040",
+   "Arn": "arn:aws:iam::111122223333:role/role-040",
+   "AssumeRolePolicyDocument": {
+    "Version": "2012-10-17",
+    "Statement": [
+     {
+      "Effect": "Allow",
+      "Principal": {
+       "Service": [
+        "ec2.amazonaws.com"
+       ]
+      },
+      "Action": "sts:AssumeRole"
+     }
+    ]
+   },
+   "RolePolicyList": [
+    {
+     "PolicyName": "role-040-policy-1",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "cloudwatch:GetMetricData"
+        ],
+        "Resource": "*"
+       }
+      ]
+     }
+    }
+   ],
+   "AttachedManagedPolicies": []
+  },
+  {
+   "RoleName": "role-042",
+   "Arn": "arn:aws:iam::111122223333:role/role-042",
+   "AssumeRolePolicyDocument": {
+    "Version": "2012-10-17",
+    "Statement": [
+     {
+      "Effect": "Allow",
+      "Principal": {
+       "Service": [
+        "lambda.amazonaws.com"
+       ]
+      },
+      "Action": "sts:AssumeRole"
+     },
+     {
+      "Effect": "Allow",
+      "Principal": {
+       "AWS": [
+        "arn:aws:iam::111122223333:role/role-043"
+       ]
+      },
+      "Action": "sts:AssumeRole"
+     }
+    ]
+   },
+   "RolePolicyList": [
+    {
+     "PolicyName": "role-042-policy-1",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "dynamodb:Query"
+        ],
+        "Resource": "*"
+       }
+      ]
+     }
+    },
+    {
+     "PolicyName": "role-042-policy-2",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "sts:AssumeRole"
+        ],
+        "Resource": "*"
+       }
+      ]
+     }
+    }
+   ],
+   "AttachedManagedPolicies": []
+  },
+  {
+   "RoleName": "role-043",
+   "Arn": "arn:aws:iam::111122223333:role/role-043",
+   "AssumeRolePolicyDocument": {
+    "Version": "2012-10-17",
+    "Statement": [
+     {
+      "Effect": "Allow",
+      "Principal": {
+       "Service": [
+        "ec2.amazonaws.com"
+       ]
+      },
+      "Action": "sts:AssumeRole"
+     },
+     {
+      "Effect": "Allow",
+      "Principal": {
+       "AWS": [
+        "arn:aws:iam::111122223333:user/user-041"
+       ]
+      },
+      "Action": "sts:AssumeRole"
+     }
+    ]
+   },
+   "RolePolicyList": [
+    {
+     "PolicyName": "role-043-policy-1",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "ec2:DescribeInstances"
+        ],
+        "Resource": "*"
+       }
+      ]
+     }
+    },
+    {
+     "PolicyName": "role-043-policy-2",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "sts:AssumeRole"
+        ],
+        "Resource": "*"
+       }
+      ]
+     }
+    },
+    {
+     "PolicyName": "role-043-policy-3",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "sts:AssumeRole"
+        ],
+        "Resource": "arn:aws:iam::111122223333:role/role-042"
+       }
+      ]
+     }
+    }
+   ],
+   "AttachedManagedPolicies": []
+  },
+  {
+   "RoleName": "role-045",
+   "Arn": "arn:aws:iam::111122223333:role/role-045",
+   "AssumeRolePolicyDocument": {
+    "Version": "2012-10-17",
+    "Statement": [
+     {
+      "Effect": "Allow",
+      "Principal": {
+       "Service": [
+        "ec2.amazonaws.com"
+       ]
+      },
+      "Action": "sts:AssumeRole"
+     }
+    ]
+   },
+   "RolePolicyList": [
+    {
+     "PolicyName": "role-045-policy-1",
+     "PolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Effect": "Allow",
+        "Action": [
+         "iam:GetUser"
+        ],
+        "Resource": "*"
+       }
+      ]
+     }
+    }
+   ],
+   "AttachedManagedPolicies": []
+  }
+ ],
+ "Policies": []
+}

@@ -1,0 +1,7 @@
+method,found,planted,false_paths,avg_stealth_cost,nodes_expanded,time_ms
+audit,0,95,0,—,0,0.01
+grep,95,95,215,—,0,3.72
+bfs,95,95,0,5.96,944,0.95
+ucs,95,95,0,5.88,951,1.19
+astar,95,95,0,5.88,333,1.01
+mdp,28,95,0,2.79,0,1.56
