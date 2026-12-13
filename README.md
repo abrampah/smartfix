@@ -58,6 +58,7 @@ pip install -r requirements.txt
 
 ## Run it
 The test accounts are already in the repository; `make_accounts.py` rebuilds them (same seed, same accounts).
+```
 python make_accounts.py                                       # builds demo + test accounts
 python smartfix.py accounts/demo.json                         # scan
 python smartfix.py accounts/demo.json --from intern --compare # BFS vs UCS vs A*, ranked routes
